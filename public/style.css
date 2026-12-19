@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+body {
+  margin: 0;
+  display: grid;
+  place-items: start center;
+  min-height: 100vh;
+}
+main {
+  width: min(640px, 100% - 32px);
+  padding: 48px 0;
+}
+section {
+  margin-top: 24px;
+}
+pre {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  padding: 12px;
+  border-radius: 8px;
+  overflow: auto;
+}
+input,
+button {
+  font: inherit;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #8886;
+}
+button {
+  cursor: pointer;
+}
